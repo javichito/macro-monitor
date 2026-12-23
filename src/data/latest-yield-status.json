@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-22T02:34:20.451Z",
+  "timestamp": "2026-12-23T01:06:11.278Z",
   "sovereignCode": "USA",
-  "us10Y": 4.98,
-  "us2Y": 4.81,
-  "us3M": 4.42,
-  "spread10Y2Y": 0.17,
-  "spread10Y3M": 0.56,
+  "us10Y": 5.02,
+  "us2Y": 4.86,
+  "us3M": 4.45,
+  "spread10Y2Y": 0.16,
+  "spread10Y3M": 0.57,
   "curveShape": "flat",
-  "recessionProbability12M": 18.1,
+  "recessionProbability12M": 17.9,
   "activeAlerts": []
 }
