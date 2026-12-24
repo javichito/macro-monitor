@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-23T01:06:11.278Z",
+  "timestamp": "2026-12-24T01:12:16.130Z",
   "fedAssetsBillion": 6750,
   "tgaBillion": 850,
-  "reverseRepoBillion": 0,
+  "reverseRepoBillion": 1,
   "netLiquidityTrillion": 5.9,
   "weeklyDeltaBillion": 20,
   "triggers": {
     "rrpDepleted": true,
-    "rrpBufferLevelBillion": 0,
+    "rrpBufferLevelBillion": 1,
     "impulseDirection": "neutral",
     "impulseBillion": 20,
     "inflectionBreached": true
@@ -16,7 +16,7 @@
     {
       "id": "rrp-floor-breach",
       "level": "CRITICAL",
-      "headline": "⚠️ Overnight Reverse Repo Buffer Low: $0B",
+      "headline": "⚠️ Overnight Reverse Repo Buffer Low: $1B",
       "body": "ON RRP stands below the $150B safety threshold. Future Treasury issuance will drain commercial bank reserves directly."
     }
   ]
