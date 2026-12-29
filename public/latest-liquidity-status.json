@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-26T00:57:23.257Z",
-  "fedAssetsBillion": 6750,
-  "tgaBillion": 850,
+  "timestamp": "2026-12-29T03:30:10.705Z",
+  "fedAssetsBillion": 6758,
+  "tgaBillion": 900,
   "reverseRepoBillion": 1,
-  "netLiquidityTrillion": 5.9,
-  "weeklyDeltaBillion": 30,
+  "netLiquidityTrillion": 5.86,
+  "weeklyDeltaBillion": -40,
   "triggers": {
     "rrpDepleted": true,
     "rrpBufferLevelBillion": 1,
-    "impulseDirection": "neutral",
-    "impulseBillion": 30,
+    "impulseDirection": "contraction",
+    "impulseBillion": -40,
     "inflectionBreached": true
   },
   "activeAlerts": [
@@ -22,8 +22,8 @@
     {
       "id": "weekly-impulse-trigger",
       "level": "IMPULSE",
-      "headline": "🚀 Fed Net Liquidity Impulse: +$30B Weekly",
-      "body": "Net Liquidity reached $5.9T, creating a high-powered liquidity neutral cycle."
+      "headline": "🚀 Fed Net Liquidity Impulse: $-40B Weekly",
+      "body": "Net Liquidity reached $5.86T, creating a high-powered liquidity contraction cycle."
     }
   ]
 }
