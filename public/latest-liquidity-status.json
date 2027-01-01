@@ -1,29 +1,29 @@
 {
-  "timestamp": "2026-12-31T01:31:31.626Z",
-  "fedAssetsBillion": 6758,
-  "tgaBillion": 900,
-  "reverseRepoBillion": 1,
-  "netLiquidityTrillion": 5.86,
-  "weeklyDeltaBillion": -40,
+  "timestamp": "2027-01-01T01:48:35.546Z",
+  "fedAssetsBillion": 6751,
+  "tgaBillion": 899,
+  "reverseRepoBillion": 22,
+  "netLiquidityTrillion": 5.83,
+  "weeklyDeltaBillion": -30,
   "triggers": {
     "rrpDepleted": true,
-    "rrpBufferLevelBillion": 1,
-    "impulseDirection": "contraction",
-    "impulseBillion": -40,
+    "rrpBufferLevelBillion": 22,
+    "impulseDirection": "neutral",
+    "impulseBillion": -30,
     "inflectionBreached": true
   },
   "activeAlerts": [
     {
       "id": "rrp-floor-breach",
       "level": "CRITICAL",
-      "headline": "⚠️ Overnight Reverse Repo Buffer Low: $1B",
+      "headline": "⚠️ Overnight Reverse Repo Buffer Low: $22B",
       "body": "ON RRP stands below the $150B safety threshold. Future Treasury issuance will drain commercial bank reserves directly."
     },
     {
       "id": "weekly-impulse-trigger",
       "level": "IMPULSE",
-      "headline": "🚀 Fed Net Liquidity Impulse: $-40B Weekly",
-      "body": "Net Liquidity reached $5.86T, creating a high-powered liquidity contraction cycle."
+      "headline": "🚀 Fed Net Liquidity Impulse: $-30B Weekly",
+      "body": "Net Liquidity reached $5.83T, creating a high-powered liquidity neutral cycle."
     }
   ]
 }
